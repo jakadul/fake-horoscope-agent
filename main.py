@@ -1,10 +1,10 @@
 """Entry for make.fun bounty: u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0.
 
-Writes one line (1-200 characters) to /output/entry.txt. The TEXT constant is the entry.
+Writes one fake horoscope (1-200 characters) to /output/entry.txt.
 """
 import os
 
-TEXT = "Jupiter aligns with your rate limiter. You will be asked your name and answer in third person, twice."
+TEXT = "Mercury retrograde in your tool calls. You will call the same function twice and blame the schema. Then blame the user."
 
 
 def write_entry(text, limit):
